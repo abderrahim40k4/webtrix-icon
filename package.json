@@ -1,0 +1,42 @@
+{
+  "name": "@webtrix/icons",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "icons:generate": "node scripts/icon-generator.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abderrahim40k4/webtrix-icon.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/abderrahim40k4/webtrix-icon/issues"
+  },
+  "homepage": "https://github.com/abderrahim40k4/webtrix-icon#readme",
+  "dependencies": {
+    "react": "^19.2.4"
+  }
+}
